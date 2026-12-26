@@ -17,11 +17,12 @@ An SSH and SFTP client with a dashboard, a monitor and a security check for your
 [What it does](#what-it-does) ·
 [Install guide](docs/Install.md) ·
 [Is it safe?](#is-it-safe) ·
-[Build it](docs/Building.md)
+[Build it](docs/Building.md) ·
+[How it was built](https://fazleyrabbi.dev/projects/keymoor-ssh-sftp-client)
 
 </div>
 
-*A key gives you access. A mooring keeps you secure.* Keymoor puts both in one place: you work on your servers, and you see and fix what makes them unsafe. It was called Kodescape Shell until version 0.9.
+*A key gives you access. A mooring keeps you secure.* Keymoor puts both in one place: you work on your servers, and you see and fix what makes them unsafe.
 
 Your hosts, keys and snippets live in an encrypted vault on your device. There is no account, no subscription and no usage data. If you want your devices to stay in step, they sync through a Firebase project of your own, and everything in it is encrypted first.
 
@@ -316,4 +317,4 @@ The Mac, iPhone and iPad apps are written in SwiftUI. The Windows, Linux and And
 
 [Apache License 2.0](LICENSE). Copyright 2026 Fazley Rabbi. The licences of the software inside the app are in [Licenses.txt](apple/App/Resources/Licenses.txt).
 
-Keymoor is made by [Kodescape](https://kodescape.com). Its name and icon are not covered by the license. Termius, Wazuh and other names belong to their owners; this project has no connection to them.
+Keymoor is made by [Fazley Rabbi](https://fazleyrabbi.dev), who wrote up [why and how it was built](https://fazleyrabbi.dev/projects/keymoor-ssh-sftp-client). Its name and icon are not covered by the license. Termius, Wazuh and other names belong to their owners; this project has no connection to them.
